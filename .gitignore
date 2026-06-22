@@ -1,0 +1,35 @@
+# Next.js
+.next/
+out/
+
+# Node
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# ChromaDB
+backend/chroma_db/
+
+# Uploads
+backend/uploads/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

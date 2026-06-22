@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+aiofiles
+chromadb
+google-generativeai
+python-dotenv
+pymupdf
+python-docx
+pytesseract
+pdf2image
+pydantic
